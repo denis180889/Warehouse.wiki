@@ -1,7 +1,7 @@
 This page contains list of tasks for developer to work on
 
 TODO:
-* https://github.com/denis180889/Warehouse/issues/3
+* https://github.com/denis180889/Warehouse/issues/3 (3h)
 * https://github.com/denis180889/Warehouse/issues/2
 * https://github.com/denis180889/Warehouse/issues/4
 * https://github.com/denis180889/Warehouse/issues/1
