@@ -1,2 +1,1 @@
-This is a main project page
-It contains info for developers 
+Contains helpfull info for developers, e.g. brief list of git commands, main pitfalls, etc...
