@@ -8,4 +8,4 @@
 `git commit -m "some comment here"`
 3. Push branch to remote using command `git push origin ticket/n`
 4. Go to github and create pull request of ticket/n to develop branch. Provide this pull request to reviewer.
-5. After reviewer accepts pull request, merge ticket/n to develop (this could be done from github or from console using commands `git checkout develop` and 'git merge --no-ff ticket/n')
+5. After reviewer accepts pull request, merge ticket/n to develop (this could be done from github or from console using two commands `git checkout develop` and `git merge --no-ff ticket/n`)
