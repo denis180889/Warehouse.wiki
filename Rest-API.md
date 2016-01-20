@@ -1,3 +1,3 @@
-
-URL | Method | Description | Input JSON | Output JSON (success) | Output JSON (failure) 
-----------------------------------------------------------------------------------------
+| URL | Method | Description | Input JSON | Output JSON (success) | Output JSON (failure) |
+| --- |--------|-------------|------------|-----------------------|-----------------------|
+|/warehouse| POST | Creates warehouse | {“name” : “name here”,“description” : “description here”,“longitude” : “value here”,“latitude” : “value here”,“capacity” : “value here”} | {“id” : “id here”}|{“code” : “WAREHOUSE_NAME_EXISTS”,“description” : “some more details here”}|
