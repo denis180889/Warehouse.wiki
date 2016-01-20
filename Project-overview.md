@@ -1,9 +1,6 @@
 # General idea
 
-## Step 1.
 Create web application that provides operation on virtual warehouses like add warehouse, get warehouse information, add item to warehouse, get items list, delete item, get single item details
-## Step 2.
-… to be defined later.
 
 # Implementation
 
