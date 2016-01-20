@@ -1,1 +1,1 @@
-Welcome to the Warehouse wiki!
+This is a main project page
